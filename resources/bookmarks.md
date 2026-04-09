@@ -1,0 +1,3 @@
+- **Exam Guide PDF**: https://d1.awsstatic.com/training-and-certification/docs-ml-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf
+- **Skill Builder Exam Prep**: https://explore.skillbuilder.aws/learn/course/external/view/elearning/19688/exam-prep-aws-certified-machine-learning-engineer-associate-mla-c01
+- **Official Practice Question Set (free)**: search "MLA-C01 practice" on Skill Builder
