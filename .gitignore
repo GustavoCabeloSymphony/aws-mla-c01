@@ -1,1 +1,4 @@
+.cursor/
+.env.local
 .venv/
+venv/
